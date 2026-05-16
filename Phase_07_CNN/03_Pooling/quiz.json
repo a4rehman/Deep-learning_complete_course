@@ -1,0 +1,49 @@
+﻿{
+    "topic":  "Pooling",
+    "questions":  [
+                      {
+                          "answer":  0,
+                          "question":  "What is the main purpose of ",
+                          "explanation":  "Pooling is useful because it solves a concrete learning, modeling, or deployment problem.",
+                          "options":  [
+                                          "To solve a learning or production problem",
+                                          "To avoid using data",
+                                          "To remove model evaluation",
+                                          "To skip preprocessing"
+                                      ]
+                      },
+                      {
+                          "answer":  0,
+                          "question":  "What should you check first when a neural model fails?",
+                          "explanation":  "Most deep learning issues start with data, shapes, labels, or preprocessing.",
+                          "options":  [
+                                          "Data quality and tensor shapes",
+                                          "Only the color theme",
+                                          "The README badges",
+                                          "The file name"
+                                      ]
+                      },
+                      {
+                          "answer":  0,
+                          "question":  "Why do validation metrics matter?",
+                          "explanation":  "Validation metrics show how the model behaves on data not used for fitting.",
+                          "options":  [
+                                          "They estimate generalization",
+                                          "They replace training",
+                                          "They remove the need for tests",
+                                          "They guarantee deployment success"
+                                      ]
+                      },
+                      {
+                          "answer":  0,
+                          "question":  "Which mindset is best for production AI?",
+                          "explanation":  "Production AI requires model quality plus operational reliability.",
+                          "options":  [
+                                          "Measure accuracy, latency, cost, safety, and drift",
+                                          "Only maximize training accuracy",
+                                          "Ignore monitoring",
+                                          "Deploy every notebook directly"
+                                      ]
+                      }
+                  ]
+}
